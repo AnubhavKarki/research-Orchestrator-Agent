@@ -1,0 +1,6 @@
+Preferred name for correspondence: Alex Rivera.
+Role: product analyst at a fictional logistics SaaS prototype, "RouteBench."
+Interests: short executive summaries, metric-heavy tables, and conservative claims backed by primary sources.
+Location (fictional persona): Portland, Oregon.
+Tone: neutral, professional; avoid hype and unsubstantiated superlatives.
+Output: prefers Markdown with clear H2 section headers and inline citations where possible.
